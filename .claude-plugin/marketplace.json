@@ -1,0 +1,14 @@
+{
+  "name": "smysl",
+  "owner": {
+    "name": "Davronbek Abdulatif"
+  },
+  "description": "Скилл smysl для Claude Code: смысловая редактура деловых текстов на русском.",
+  "plugins": [
+    {
+      "name": "smysl",
+      "source": "./",
+      "description": "Смысловая редактура деловых текстов на русском: агент-новичок без контекста и редактор смысла."
+    }
+  ]
+}
